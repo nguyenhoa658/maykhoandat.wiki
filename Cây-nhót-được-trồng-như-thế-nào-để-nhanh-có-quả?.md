@@ -26,7 +26,7 @@ Làm đất và đào hố
 
 Để trồng cần tạo hố trồng rộng 0,8 – 1m, sâu 0,6 – 0,8m. Trước khi đem trồng cần tiến hành bón phân chuồng loại mục cùng phân lân tạo dinh dưỡng cho gốc cây dễ phát triển.
 
-Trước khi tạo hố cần dọn dẹp sạc cỏ, bón lót rồi để ải cách khoảng 10- 15 ngày rồi hãy trồng. Nếu bà con trồng với số lượng lớn thì nên sử dụng **[https://dienmaybaongoc.vn/may-khoang-lo-trong-cay.html](may khoan lo trong cay)** để tạo hố vừa nhanh vừa đỡ tốn sức.
+Trước khi tạo hố cần dọn dẹp sạc cỏ, bón lót rồi để ải cách khoảng 10- 15 ngày rồi hãy trồng. Nếu bà con trồng với số lượng lớn thì nên sử dụng **[may khoan lo trong cay](https://dienmaybaongoc.vn/may-khoang-lo-trong-cay.html)** để tạo hố vừa nhanh vừa đỡ tốn sức.
 
 Kỹ thuật trồng cây nhót
 
