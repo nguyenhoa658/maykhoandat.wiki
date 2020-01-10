@@ -16,7 +16,7 @@ Làm đất vào đào hố
 
 - Trước khi đào hố cần phải được vệ sinh vườn sach sẽ, dọn rác và làm cỏ để tránh tình trạng cỏ ăn hết chất dinh dưỡng của cây.
 
--  Sử dụng may khoan lo trong cay đào hố có kích thước 60x60x60 cm.
+-  Sử dụng **[Máy khoan lỗ trồng cây](https://dienmaybaongoc.vn/may-khoang-lo-trong-cay.html)** đào hố có kích thước 60x60x60 cm.
 
 Nên bón lót với vôi, phân chuồng hoai mục, phân lân rồi phơi ải từ 15 - 20 ngày trước trồng để xử lý các mầm bệnh có trong đất.
 
